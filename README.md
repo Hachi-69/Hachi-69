@@ -78,16 +78,16 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 13 August 2025 - To: 02 December 2026
+From: 13 August 2025 - To: 04 December 2026
 
-Total Time: 140 hrs 35 mins
+Total Time: 140 hrs 45 mins
 
-Java                76 hrs                █████████████▒░░░░░░░░░░░   53.91 %
-Python              35 hrs 22 mins        ██████▒░░░░░░░░░░░░░░░░░░   25.09 %
-PHP                 10 hrs 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 %
+Java                76 hrs                █████████████▒░░░░░░░░░░░   53.84 %
+Python              35 hrs 22 mins        ██████▒░░░░░░░░░░░░░░░░░░   25.06 %
+PHP                 10 hrs 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.40 %
 HTML                4 hrs 38 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.29 %
+sh                  3 hrs 47 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.69 %
 JavaScript          3 hrs 45 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.66 %
-sh                  3 hrs 37 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.57 %
 Markdown            2 hrs 54 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.06 %
 CSS                 1 hr 45 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.25 %
 JSON                51 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 %
